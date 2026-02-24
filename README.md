@@ -1,16 +1,18 @@
-## Hi there 👋
+Miguel Abdala
 
-<!--
-**miguel-jar/miguel-jar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Control and Automation Engineer** and **Electronics Technician**, currently pursuing an **M.Sc. in Telecommunications** at Inatel. 
 
-Here are some ideas to get you started:
+## 🚀 Technical Toolbox
+### Core Languages
+* Python: Advanced development, focused on Automation, Scripting, and Data Analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Java: Solid foundations in Object-Oriented Programming (OOP) and Software Architecture.
+
+* C / C++: Applied to Embedded Systems, Microcontrollers, and Hardware interfacing.
+
+### Hardware & Electronics (Technician Background)
+* Circuit Design: Advanced troubleshooting, PCB prototyping, and electronics maintenance.
+
+* Embedded Systems: Firmware development and hardware-software integration.
+
+* Prototyping: 3D Modeling (CAD) and 3D Printing for robotics and mechanical parts.
